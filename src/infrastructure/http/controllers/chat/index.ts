@@ -1,0 +1,1 @@
+export { createChatController } from './chat.controller'
